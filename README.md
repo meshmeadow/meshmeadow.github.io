@@ -1,2 +1,5 @@
 # meshmeadow.github.io
-Shalmali - Motion Designer portfolio (built site)
+
+Built files for my portfolio: https://meshmeadow.github.io
+
+Source code: https://github.com/meshmeadow/portfolio-v2
